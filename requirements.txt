@@ -1,0 +1,6 @@
+confluent-kafka==2.3.0
+psycopg2-binary==2.9.9
+pandas==2.1.0
+faker==19.13.0
+python-dotenv==1.0.0
+sqlalchemy==2.0.23

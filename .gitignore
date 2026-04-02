@@ -1,0 +1,23 @@
+# Credenciales y variables de entorno — NUNCA subir a GitHub
+.env
+config/gcp_credentials.json
+
+# Logs de Airflow y Python
+logs/
+*.log
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos temporales
+*.tmp
+test_db.py
+test_db2.py
+find_pg.py
+
+# Volúmenes de Docker
+postgres_data/
+grafana_data/
+
+# VS Code
+.vscode/
