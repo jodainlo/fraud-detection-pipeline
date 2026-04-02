@@ -4,7 +4,7 @@ Pipeline de detección de fraude bancario en tiempo real. Genera transacciones b
 
 ---
 
-![Arquitectura del Pipeline](images\diagrama.png)
+![Arquitectura del Pipeline](images/diagrama.png)
 
 ---
 
